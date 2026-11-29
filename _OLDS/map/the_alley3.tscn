@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cnmsqjtb4k452"]
 
-[ext_resource type="PackedScene" uid="uid://gsy13o5qpusd" path="res://map/building/building.tscn" id="1_skqml"]
+[ext_resource type="PackedScene" uid="uid://gsy13o5qpusd" path="res://_OLDS/map/full_building/building.tscn" id="1_skqml"]
 [ext_resource type="PackedScene" uid="uid://ba3egdfstyurg" path="res://map/decorations/ceiling_light.tscn" id="2_0cjcx"]
 [ext_resource type="PackedScene" uid="uid://cb8x4mdlci3ff" path="res://game_objects/ball/ball_machines/BallMachineStraight.tscn" id="3_0cjcx"]
 [ext_resource type="PackedScene" uid="uid://dv0oh64nri52" path="res://game_objects/ball/ball_machines/BallMachine.tscn" id="3_6klam"]

@@ -2,6 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://dcly50g1obeg4" path="res://map/lanes/assemblage/lane_seperater.tscn" id="1_usmcd"]
 [ext_resource type="PackedScene" uid="uid://bhccjrlkmfx52" path="res://map/lanes/lane.tscn" id="2_ikhu4"]
+[ext_resource type="PackedScene" uid="uid://dv0oh64nri52" path="res://game_objects/ball/ball_machines/BallMachine.tscn" id="3_ws6c1"]
+[ext_resource type="PackedScene" uid="uid://r2jqi5jlxsba" path="res://map/decorations/lounging/lounge.tscn" id="4_6sx2p"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_usmcd"]
 resource_name = "Performance Floor"
@@ -56,6 +58,15 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, 0)
 [node name="LaneSeperater7" parent="." unique_id=530242221 instance=ExtResource("1_usmcd")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 0)
 
+[node name="BallMachine" parent="." unique_id=1951559352 instance=ExtResource("3_ws6c1")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -16.5, 0, 21.25)
+
+[node name="BallMachine2" parent="." unique_id=718316133 instance=ExtResource("3_ws6c1")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -0.5, 0, 21.25)
+
+[node name="BallMachine3" parent="." unique_id=933449838 instance=ExtResource("3_ws6c1")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 15.5, 0, 21.25)
+
 [node name="Stepper" type="MeshInstance3D" parent="." unique_id=310910933]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 19.75)
 mesh = SubResource("BoxMesh_qn6fe")
@@ -68,3 +79,6 @@ collision_mask = 129
 [node name="CollisionShape3D" type="CollisionShape3D" parent="18" unique_id=1069765935]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 19.75)
 shape = SubResource("BoxShape3D_bsava")
+
+[node name="Lounge" parent="." unique_id=594232371 instance=ExtResource("4_6sx2p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 36)

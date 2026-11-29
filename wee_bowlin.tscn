@@ -1,14 +1,12 @@
 [gd_scene format=3 uid="uid://gliypqhesgkr"]
 
 [ext_resource type="Script" uid="uid://dpajpqkoficwd" path="res://wee_bowling.gd" id="1_8bn30"]
-[ext_resource type="PackedScene" uid="uid://cnmsqjtb4k452" path="res://map/the_alley.tscn" id="2_eq3t8"]
+[ext_resource type="PackedScene" uid="uid://c6s26fwh5g38r" path="res://map/building/building.tscn" id="2_eq3t8"]
 [ext_resource type="PackedScene" uid="uid://do53qj7jk7esd" path="res://multiplayer/wee_bowling_menu.tscn" id="2_rdx6i"]
 [ext_resource type="PackedScene" uid="uid://c5wp577lftwwe" path="res://player/player/player.tscn" id="4_eq3t8"]
 
 [node name="WeeBowlin" type="Node" unique_id=1271250447]
 script = ExtResource("1_8bn30")
-
-[node name="TheAlley3" parent="." unique_id=705342910 instance=ExtResource("2_eq3t8")]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=907784143]
 visible = false
@@ -32,3 +30,7 @@ vertical_alignment = 1
 [node name="WeeBowlingMenu" parent="." unique_id=13288426 instance=ExtResource("2_rdx6i")]
 
 [node name="Player" parent="." unique_id=416993745 instance=ExtResource("4_eq3t8")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="Building" parent="." unique_id=1736029031 instance=ExtResource("2_eq3t8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -55, 0, -11)
