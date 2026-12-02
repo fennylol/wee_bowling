@@ -2,8 +2,11 @@
 
 [ext_resource type="PackedScene" uid="uid://ba3egdfstyurg" path="res://map/decorations/ceiling_light.tscn" id="1_gebxm"]
 [ext_resource type="PackedScene" uid="uid://djpg8u8mm8yfy" path="res://map/building/entryway.tscn" id="1_wfdp6"]
+[ext_resource type="Material" uid="uid://bs55gof5ehkdm" path="res://map/roof_mat.tres" id="4_2gaca"]
 [ext_resource type="PackedScene" uid="uid://cb8x4mdlci3ff" path="res://game_objects/ball/ball_machines/BallMachineStraight.tscn" id="4_j5kf3"]
 [ext_resource type="Texture2D" uid="uid://bg3gf1cip8ayp" path="res://map/custom_floor.png" id="4_mhxvb"]
+[ext_resource type="Material" uid="uid://cyaciha8vjvxk" path="res://map/roof_wall_mat.tres" id="5_6fcab"]
+[ext_resource type="Material" uid="uid://t1kavuhg2tmt" path="res://map/wall_mat.tres" id="6_2gaca"]
 [ext_resource type="PackedScene" uid="uid://cu6ymp5hv4tjx" path="res://map/lanes/assemblage/lane_room.tscn" id="7_088yb"]
 [ext_resource type="PackedScene" uid="uid://b8rrnfcl2vn1b" path="res://map/lanes/duel_lanes/duel_lane.tscn" id="9_en7nm"]
 [ext_resource type="PackedScene" uid="uid://dei40816j12qd" path="res://map/decorations/skiball/skiball.tscn" id="10_rjae2"]
@@ -300,35 +303,43 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 3.5)
 [node name="lobby" type="MeshInstance3D" parent="Ceiling" unique_id=14873960]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 15, -5)
 mesh = SubResource("BoxMesh_c1rww")
+surface_material_override/0 = ExtResource("4_2gaca")
 
 [node name="intralane_hallway" type="MeshInstance3D" parent="Ceiling" unique_id=561671771]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 15, -4)
 mesh = SubResource("BoxMesh_bsava")
+surface_material_override/0 = ExtResource("4_2gaca")
 
 [node name="singles_zone" type="MeshInstance3D" parent="Ceiling" unique_id=1408665147]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.75, 8, -39)
 layers = 2
 mesh = SubResource("BoxMesh_lk25g")
+surface_material_override/0 = ExtResource("4_2gaca")
 
 [node name="doubles_zone" type="MeshInstance3D" parent="Ceiling" unique_id=261849005]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 25, 8.5)
 mesh = SubResource("BoxMesh_yd35y")
+surface_material_override/0 = ExtResource("4_2gaca")
 
 [node name="doubles_zone_north_wall" type="MeshInstance3D" parent="Ceiling" unique_id=1551165957]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 20.5, -0.5)
 mesh = SubResource("BoxMesh_tsajy")
+surface_material_override/0 = ExtResource("5_6fcab")
 
 [node name="doubles_zone_east_wall" type="MeshInstance3D" parent="Ceiling" unique_id=1315548816]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.5, 20.5, 8)
 mesh = SubResource("BoxMesh_kw2lf")
+surface_material_override/0 = ExtResource("5_6fcab")
 
 [node name="singles_zone_east_wall" type="MeshInstance3D" parent="Ceiling" unique_id=863758206]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 12, -18)
 mesh = SubResource("BoxMesh_floss")
+surface_material_override/0 = ExtResource("5_6fcab")
 
 [node name="singles_zone_south_wall" type="MeshInstance3D" parent="Ceiling" unique_id=768828735]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.25, 12, -8.5)
 mesh = SubResource("BoxMesh_mhxvb")
+surface_material_override/0 = ExtResource("5_6fcab")
 
 [node name="lounge_pillar" type="MeshInstance3D" parent="Ceiling" unique_id=228087006]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.5, 5, -8.5)
@@ -380,10 +391,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.5)
 [node name="north_wall" type="MeshInstance3D" parent="Walls" unique_id=1915700794]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.75, 12, -27.5)
 mesh = SubResource("BoxMesh_0qefw")
+surface_material_override/0 = ExtResource("6_2gaca")
 
 [node name="north_wall2" type="MeshInstance3D" parent="Walls" unique_id=1240763171]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 14.75, -69.5)
 mesh = SubResource("BoxMesh_jx3sn")
+surface_material_override/0 = ExtResource("6_2gaca")
 
 [node name="north_wall2b" type="MeshInstance3D" parent="Walls" unique_id=1361937056]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2499998, -69.49999)
@@ -392,26 +405,32 @@ mesh = SubResource("ArrayMesh_0fvqc")
 [node name="north_wall3" type="MeshInstance3D" parent="Walls" unique_id=1687940380]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.75, 12, -27.5)
 mesh = SubResource("BoxMesh_536mj")
+surface_material_override/0 = ExtResource("6_2gaca")
 
 [node name="east_wall" type="MeshInstance3D" parent="Walls" unique_id=1574535160]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 58.5, 12, -5)
 mesh = SubResource("BoxMesh_rnsrj")
+surface_material_override/0 = ExtResource("6_2gaca")
 
 [node name="east_wall2" type="MeshInstance3D" parent="Walls" unique_id=976439255]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 12, -48.5)
 mesh = SubResource("BoxMesh_1e7gm")
+surface_material_override/0 = ExtResource("6_2gaca")
 
 [node name="south_wall" type="MeshInstance3D" parent="Walls" unique_id=1428989267]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 12, 17.5)
 mesh = SubResource("BoxMesh_xlftk")
+surface_material_override/0 = ExtResource("6_2gaca")
 
 [node name="west_wall" type="MeshInstance3D" parent="Walls" unique_id=666174921]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.5, 12, -5)
 mesh = SubResource("BoxMesh_rnsrj")
+surface_material_override/0 = ExtResource("6_2gaca")
 
 [node name="west_wall2" type="MeshInstance3D" parent="Walls" unique_id=1379884006]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25, 12, -48.5)
 mesh = SubResource("BoxMesh_1e7gm")
+surface_material_override/0 = ExtResource("6_2gaca")
 
 [node name="18" type="StaticBody3D" parent="Walls" unique_id=1457189582]
 collision_layer = 129

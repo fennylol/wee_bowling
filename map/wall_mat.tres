@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://t1kavuhg2tmt"]
+
+[ext_resource type="Texture2D" uid="uid://c1us276osx3r7" path="res://map/painted_wall.png" id="1_wcuwx"]
+
+[resource]
+albedo_texture = ExtResource("1_wcuwx")
+uv1_scale = Vector3(0.25, 0.15, 0.25)
+uv1_offset = Vector3(0, 0.775, 0)
+uv1_triplanar = true
+texture_filter = 0

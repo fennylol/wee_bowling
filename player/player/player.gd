@@ -94,6 +94,7 @@ const RARE_THROW_SOUNDS: Array[AudioStream] = [
 @onready var _Mouth     : AudioStreamPlayer3D = $mouth_for_screaming
 @onready var _ThumpZone : Area3D              = $thumpzone
 @onready var _Ragdoll   : RigidBody3D         = $seperator/Ragdoll
+@onready var _RagdollCollider: CollisionShape3D = $seperator/Ragdoll/CollisionShape3D
 
 
 var Enabled : bool  = false:
@@ -145,6 +146,7 @@ func _ready():
    _FPVCameraRestY = _FPVCamera.position.y
 
    _ThumpZone.body_entered.connect(_on_thumpzone_body_entered)
+   _set_ragdoll_active(false)
 
 
 func generate_transform_data() -> PackedByteArray:
@@ -174,10 +176,12 @@ func _physics_process(delta: float) -> void:
    if position.y <= KILL_DEPTH:
       position = Vector3.ZERO
 
+   var was_knocked_out: bool = KnockoutTimer > 0.0
    KnockoutTimer -= delta
    if KnockoutTimer > 0.0:
       _handle_knockout(delta)
    elif KnockoutTimer > -RECOVERY_TIME:
+      if was_knocked_out: _set_ragdoll_active(false)
       _handle_recovery(delta)
    else:
       _handle_movement(delta)
@@ -378,11 +382,19 @@ func _on_thumpzone_body_entered(body: Node3D) -> void:
    and body.linear_velocity.length() >= KNOCKOUT_SPEED \
    and KnockoutTimer < -RECOVERY_TIME:
          _Ragdoll.global_transform = global_transform
+         _Ragdoll.linear_velocity = Vector3.ZERO
+         _Ragdoll.angular_velocity = Vector3.ZERO
+         _set_ragdoll_active(true)
          KnockoutTime = sqrt(body.linear_velocity.length())
          KnockoutTimer = KnockoutTime
          _DashTimeLeft = 0.0
          _IsSliding = false
          body.claim(true)
+
+
+func _set_ragdoll_active(active: bool) -> void:
+   _RagdollCollider.disabled = not active
+   _Ragdoll.freeze = not active
 
 
 func _handle_knockout(delta: float) -> void:

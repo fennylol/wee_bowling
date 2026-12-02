@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bs55gof5ehkdm"]
+
+[ext_resource type="Texture2D" uid="uid://bfp3gxvea16jj" path="res://map/custom_roof.png" id="1_4xich"]
+
+[resource]
+albedo_texture = ExtResource("1_4xich")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+uv1_triplanar = true
